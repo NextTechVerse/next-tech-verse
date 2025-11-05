@@ -7,7 +7,7 @@ import HomePage from './pages/HomePage';
 import CategoryPage from './pages/CategoryPage';
 import ArticlePage from './pages/ArticlePage';
 import LoginPage from './pages/LoginPage';
-import AboutPage from './pages/AboutPage';
+import AboutPage from './pages/AboutPage'; 
 
 // Protected route component
 const ProtectedRoute: React.FC<{ children: React.ReactNode }> = ({ children }) => {
