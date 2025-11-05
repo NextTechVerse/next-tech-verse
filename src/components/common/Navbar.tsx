@@ -20,6 +20,8 @@ const Navbar: React.FC = () => {
     { name: 'Technology', path: '/category/technology' },
     { name: 'News', path: '/category/news' },
     { name: 'Artificial Intelligence', path: '/category/ai' },
+    {name: 'About', path: '/about' },
+
   ];
 
   useEffect(() => {
@@ -49,6 +51,7 @@ const Navbar: React.FC = () => {
           : 'bg-transparent'
       }`}
     >
+      
       <div className="container mx-auto px-4 py-3 flex justify-between items-center">
         <Link to="/" className="z-10">
           <Logo />

@@ -7,6 +7,7 @@ import HomePage from './pages/HomePage';
 import CategoryPage from './pages/CategoryPage';
 import ArticlePage from './pages/ArticlePage';
 import LoginPage from './pages/LoginPage';
+import AboutPage from './pages/AboutPage';
 
 // Protected route component
 const ProtectedRoute: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -35,7 +36,7 @@ function AppContent() {
             <Route path="/login" element={<LoginPage />} />
             <Route path="/category/:category" element={<CategoryPage />} />
             <Route path="/article/:id" element={<ArticlePage />} />
-            
+            <Route path="/about" element={<AboutPage />} />
             {/* Redirect any unmatched routes to home */}
             <Route path="*" element={<Navigate to="/" replace />} />
           </Routes>
